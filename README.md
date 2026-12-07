@@ -44,7 +44,8 @@ gpg --show-keys wealthdb.asc
 
 - Only the maintainer can change it. Each change to the main branch is
   a signed commit, and its history cannot be rewritten.
-- One workflow runs here: the Pages build. It reads this repository and
+- Two workflows run here: the Pages build, and GitHub's code scanning
+  of this repository's code. The Pages build reads this repository and
   wealthdb's releases, and writes to Pages only. No workflow, token or
   key may write to the repository.
 - `dists/`, `.github/workflows/pages.yml` and `apt.py` are written by
