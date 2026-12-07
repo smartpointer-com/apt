@@ -1,0 +1,21 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: SmartPointer AG
+Label: SmartPointer AG
+Suite: stable
+Codename: stable
+Date: Mon, 07 Dec 2026 20:18:59 UTC
+Architectures: amd64
+Components: main
+Description: wealthdb's releases
+SHA256:
+ 63646134878ee00c42f1b16d19b79851735a63a5df41eb845921f5f874cdee7c 807 main/binary-amd64/Packages
+-----BEGIN PGP SIGNATURE-----
+
+iJEEARYKADkWIQTnlEPmNMpgvkgLN+Q77Tz+Y/ZO1gUCaxcUsxsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQO+08/mP2TtbyWAEAzVWECjqrVHKgmcIeGI0X
+L8gAEK5ZATyiVELnnUXcgokBANvu3iGvnf6kgP+3V3fcXwFzWniuFPHo4Cy6Z6Z7
+7hEG
+=qfi1
+-----END PGP SIGNATURE-----

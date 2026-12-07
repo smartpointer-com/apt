@@ -1,0 +1,18 @@
+Package: wealthdb
+Version: 0.10.5
+Architecture: amd64
+Maintainer: SmartPointer AG <hello@smartpointer.com>
+Installed-Size: 142391
+Depends: libc6 (>= 2.35), libstdc++6 (>= 12), python3 (>= 3.10), python3-venv, openjdk-21-jre-headless, curl
+Recommends: docker.io | docker-ce-cli
+Section: utils
+Priority: optional
+Homepage: https://github.com/smartpointer-com/wealthdb
+Description: household finances from every bank and broker, in one local database
+ wealthdb collects what banks and brokers show into one database on the
+ computer, and reports on it. Run 'wealthdb config' to set it up.
+ .
+ Report a problem at https://github.com/smartpointer-com/wealthdb/issues
+Filename: pool/main/w/wealthdb/wealthdb_0.10.5_amd64.deb
+Size: 39948142
+SHA256: 83ac0e47fbb6bff691d88a4aca731c9178776c354b02d6181514ba2b9c4958ff
